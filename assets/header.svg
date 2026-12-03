@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="350" viewBox="0 0 1280 350" role="img" aria-labelledby="title desc">
+  <title id="title">Vaibhav Shah — Software Engineer</title>
+  <desc id="desc">From the interface to the inference. Full stack, distributed systems, and applied AI.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#647854" opacity="0.3"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#1e291e"/><stop offset="1" stop-color="#101211"/></linearGradient>
+  </defs>
+  <rect width="1280" height="350" rx="16" fill="#101211"/>
+  <rect x="1" y="1" width="1278" height="348" rx="15" fill="none" stroke="#38442f"/>
+  <rect x="760" y="16" width="500" height="318" fill="url(#fade)"/>
+  <rect x="760" y="16" width="500" height="318" fill="url(#dots)"/>
+  <circle cx="53" cy="49" r="4" fill="#d1f28a"/>
+  <text x="68" y="54" fill="#b4bfa9" font-family="monospace" font-size="12" letter-spacing="2">SOFTWARE ENGINEER · LOS ANGELES</text>
+  <text x="49" y="119" fill="#f0f1ea" font-family="Arial,Helvetica,sans-serif" font-size="41" font-weight="700" letter-spacing="-1">Vaibhav Shah</text>
+  <text x="49" y="187" fill="#eeefea" font-family="Arial,Helvetica,sans-serif" font-size="43" letter-spacing="-1.5">From the interface</text>
+  <text x="49" y="243" fill="#eeefea" font-family="Arial,Helvetica,sans-serif" font-size="43" letter-spacing="-1.5">to the <tspan fill="#d1f28a" font-family="Georgia,serif" font-style="italic">inference.</tspan></text>
+  <path d="M50 271H695" stroke="#38442f"/>
+  <text x="50" y="302" fill="#a8b59d" font-family="monospace" font-size="12" letter-spacing="1">FULL STACK / DISTRIBUTED SYSTEMS / APPLIED AI</text>
+  <g fill="none" stroke="#728c53">
+    <circle cx="1020" cy="171" r="81"/>
+    <ellipse cx="1020" cy="171" rx="118" ry="58" transform="rotate(-34 1020 171)" opacity="0.65"/>
+    <path d="M874 98L971 143M1069 199L1163 244M874 244L971 199M1069 143L1163 98" stroke-dasharray="4 5"/>
+  </g>
+  <g fill="#1c271b" stroke="#687f4e"><rect x="808" y="74" width="104" height="37" rx="6"/><rect x="1112" y="74" width="104" height="37" rx="6"/><rect x="808" y="231" width="104" height="37" rx="6"/><rect x="1112" y="231" width="104" height="37" rx="6"/></g>
+  <g fill="#c2d5ae" font-family="monospace" font-size="11" text-anchor="middle"><text x="860" y="97">INTERFACE</text><text x="1164" y="97">RETRIEVAL</text><text x="860" y="254">SYSTEMS</text><text x="1164" y="254">EVALUATION</text></g>
+  <g transform="translate(1020 171)" stroke="#d1f28a" stroke-width="9" stroke-linecap="round"><path d="M0 -31V31M-31 0H31M-22 -22L22 22M-22 22L22 -22"/></g>
+  <text x="1020" y="308" fill="#a8b59d" font-family="monospace" font-size="10" letter-spacing="2" text-anchor="middle">BUILD. CONNECT. EVALUATE.</text>
+</svg>
